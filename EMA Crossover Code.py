@@ -10,7 +10,7 @@ from plotly.subplots import make_subplots
 from streamlit_autorefresh import st_autorefresh
 
 st.set_page_config(page_title="Live EMA Crossover", layout="wide")
-st_autorefresh(interval=1000, key="refresh_1s")
+st_autorefresh(interval=1000000, key="refresh_1s")
 
 # ---------- Sidebar inputs ----------
 st.sidebar.header("Settings")
